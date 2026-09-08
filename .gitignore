@@ -1,0 +1,34 @@
+# Virtual environment
+myvenv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# DeepFace
+.deepface/
+*.h5
+*.keras
+
+# Face data / personal data
+data/faces/*
+!data/faces/.gitkeep
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
