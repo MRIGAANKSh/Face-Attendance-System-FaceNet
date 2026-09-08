@@ -1,7 +1,6 @@
 # Virtual environment
 myvenv/
 venv/
-.env
 
 # Python
 __pycache__/
@@ -26,9 +25,10 @@ data/faces/*
 .streamlit/secrets.toml
 
 # IDE
-.vscode/
 .idea/
 
 # OS
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
